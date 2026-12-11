@@ -1,6 +1,6 @@
 cask "rrstt" do
-  version "0.5.44"
-  sha256 "89b50ac2ceb35859034c4459e6dfc060b22b0628292b89afecae94d9f67e7e23"
+  version "0.5.45"
+  sha256 "0e9baf4d56ed4f2035d2da7d2f508ca4590c506f2cbba599c4c20ed59d97bb02"
 
   url "https://rrstt.app/download/cortex-mac/#{version}"
   name "RRSTT"
